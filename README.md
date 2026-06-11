@@ -1,4 +1,4 @@
-#IoT-Automatic-Fish-Feeder
+# IoT-Automatic-Fish-Feeder
 This project is an automatic fish feeder system that utilizes Internet of Things (IoT) concepts and an Arduino Uno as the main controller. The system is designed to automate the fish feeding process, reducing the need for continuous manual intervention while ensuring efficient and consistent feeding.
 
 At the core of the hardware setup is an Arduino Uno microcontroller that manages all system operations. An HC-SR04 ultrasonic sensor is used to detect the presence of an object within a predefined distance of 5 cm. When an object enters the detection range, the Arduino processes the sensor data and activates a 9g servo motor. The servo then opens the feeding mechanism, allowing fish food to be dispensed from the storage container into the aquarium automatically.
